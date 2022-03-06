@@ -4,8 +4,14 @@ Please see the [README.md](https://github.com/ybouz2/project-tech/blob/main/READ
 
 # Project
 * [Concepts](https://github.com/ybouz2/project-tech/wiki/Concepts)
+* [Extensions](https://github.com/ybouz2/project-tech/wiki/Extensions)
+* [Linters](https://github.com/ybouz2/project-tech/wiki/Linters)
+* [Progressive Enhancement](https://github.com/ybouz2/project-tech/wiki/Progressive-Enhancement)
 
 # Front-end
+* [Progressive Enhancement](https://github.com/ybouz2/project-tech/wiki/Progressive-Enhancement)
 
 # Back-end
-
+* [Database](https://github.com/ybouz2/project-tech/wiki/Database)
+* [Templating Engines](https://github.com/ybouz2/project-tech/wiki/Templating-engine)
+* [Packages](https://github.com/ybouz2/project-tech/wiki/Packages)
