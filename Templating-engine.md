@@ -59,8 +59,8 @@ It uses a template and an input object to generate HTML or other text formats. H
 * Good global helpers support
 
 ### Con's
-Handlebars works only with HTML code
-Hard to read documentation
+* Handlebars works only with HTML code
+* Hard to read documentation
 
 ## My choice
 
