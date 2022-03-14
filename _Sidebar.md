@@ -10,7 +10,6 @@ Please see the [README.md](https://github.com/ybouz2/project-tech/blob/main/READ
 * [Design & Styling](https://github.com/ybouz2/project-tech/wiki/Concepts)
 
 # Project
-* [Concept](https://github.com/ybouz2/project-tech/wiki/Concepts)
 * [Extensions](https://github.com/ybouz2/project-tech/wiki/Extensions)
 * [Linters](https://github.com/ybouz2/project-tech/wiki/Linters)
 * [Text editors](https://github.com/ybouz2/project-tech/wiki/Text-Editors)
