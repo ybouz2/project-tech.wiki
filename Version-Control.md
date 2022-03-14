@@ -8,6 +8,18 @@ A common way of version control is by copying files to another folder. Many do t
 
 ## Centralized Version Control Systems
 
+The next big problem people ran into was having to collaborate with other developers on other systems. To counter this problem, Centralized Version Control Systems (CVCSs) were designed. These systems have a single server that contains all the versioned files, and a number of clients that check out files from that central place. For many years, this has been the standard for version control. This setup offers many advantages, especially over local VCSs. For example, everyone knows to some extent what everyone on the project is doing. Administrators have control over who can do what, and it's much easier to manage a CVCS than to deal with local databases on each client. Bu also this setup has serious drawbacks. The most obvious is that when the server goes down, nobody can do anything for a certain amount of time and nothing can be saved. Another point is that if the hard drive where the central database resides gets corrupted and no proper backups are kept, you literally lose everything. Local VCSs experience these same problems, if your entire history of a project is in one place, there is a chance that you will lose everything.
+
+![Centralized Version Control Systems](https://git-scm.com/book/en/v2/images/centralized.png)
+
+
+## Distributed Version Control Systems
+
+This is where Distributed Version Control Systems (DVCSs) come into play. In a DVCS (like Git), clients can't just get the latest snapshot of the files, but mirror the entire repository, including its entire history. So, if a server goes down and the collaboration went entirely through that server, each of the client's repositories can be copied to the server for recovery. So each clone is actually a full backup of all data. Plus, many of these systems are pretty good at having different external repositories to work with, allowing you to collaborate with different groups of people at the same time in different ways within the same project. Allows you to set up different types of workflows that are not possible in CVCSs, such as hierarchical models
+
+
+![Distributed Version Control Systems](https://git-scm.com/book/en/v2/images/distributed.png)
+
 
 
 
