@@ -6,8 +6,37 @@ You can also use the templating engine to pass data trough from your database fo
 
 ## Compare Templating engines
 
-* EJS
-* PUG (Jade)
-* HBS (Handlebars)
+
 
 ## EJS
+
+![EJS](https://cdn.codeforgeek.com/wp-content/uploads/2021/07/ejs_template_engine_in_nodejs.png)
+
+EJS simply stands for Embedded Javascript. It is a simple templating language/engine that lets its user generate HTML with plain javascript.
+EJS is mostly useful whenever you have to output HTML with a lot of javascript.
+
+### Pro's
+
+* EJS uses all the JS jargon and logic, so if you're proficient in JS, you can use EJS right away.
+* Your html/text remains pretty much the same before and after rendering. EJS filters out and performs its functions on any occurrences of its own <%= %> tags in your template.
+* Easy to learn. The syntax itself is easy to comprehend for anyone who is even somewhat familiar with JavaScript and CSS.
+* According to some benchmark tests, EJS is way faster than Jade or Haml.
+* EJS has a really smart error handling mechanism built right into it.
+
+### Con's
+* EJS has no support for the `block` functionality which allows you to reuse pieces of templates across different files.
+* Difficult to read.
+
+
+
+## PUG (Jade)
+![PUG](https://cdn-images-1.medium.com/max/547/1*PmL3-GUNxYP26qTSlVrmzw.png)
+
+PUG is a Javascript library that was previously known as JADE. It is an easy-to-code template engine used to code HTML in a more readable fashion. One upside to PUG is that it equips developers to code reusable HTML documents by pulling data dynamically from the API.
+
+### Pro's
+
+
+### Con's
+
+## HBS (Handlebars)
