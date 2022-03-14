@@ -4,7 +4,7 @@ You can create parts of code that u can use on multiple pages, like your header 
 
 You can also use the templating engine to pass data trough from your database for example. 
 
-## Compare Templating engines
+#Compare Templating engines
 
 
 
