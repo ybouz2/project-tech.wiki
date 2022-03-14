@@ -21,5 +21,10 @@ This is where Distributed Version Control Systems (DVCSs) come into play. In a D
 ![Distributed Version Control Systems](https://git-scm.com/book/en/v2/images/distributed.png)
 
 
+____________________________________________________
+
+Source: [git-scm.com](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control)
+
+
 
 
