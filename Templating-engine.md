@@ -10,4 +10,4 @@ You can also use the templating engine to pass data trough from your database fo
 * PUG (Jade)
 * HBS (Handlebars)
 
-## 
+## EJS
