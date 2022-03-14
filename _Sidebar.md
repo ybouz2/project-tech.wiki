@@ -6,10 +6,10 @@ Please see the [README.md](https://github.com/ybouz2/project-tech/blob/main/READ
 * [Concept](https://github.com/ybouz2/project-tech/wiki/Concepts)
 * [Extensions](https://github.com/ybouz2/project-tech/wiki/Extensions)
 * [Linters](https://github.com/ybouz2/project-tech/wiki/Linters)
-* [Text editors]()
-* [Command line]()
-* [Coding standarts]()
-* [Deployment]()
+* [Text editors](https://github.com/ybouz2/project-tech/wiki/Text-Editors)
+* [Command line](https://github.com/ybouz2/project-tech/wiki/Text-Editors)
+* [Coding standarts](https://github.com/ybouz2/project-tech/wiki/Text-Editors)
+* [Deployment](https://github.com/ybouz2/project-tech/wiki/Text-Editors)
 
 # Front-end
 * [Progressive Enhancement](https://github.com/ybouz2/project-tech/wiki/Progressive-Enhancement)
