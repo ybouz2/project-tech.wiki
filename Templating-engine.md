@@ -3,3 +3,11 @@ A template engine enables you to use static template files in your application. 
 You can create parts of code that u can use on multiple pages, like your header or footer. And include this on every page. so you have to write the code just once. The templating engine will compile this to regular HTML and put everything together for you.
 
 You can also use the templating engine to pass data trough from your database for example. 
+
+## Compare Templating engines
+
+* EJS
+* PUG (Jade)
+* HBS (Handlebars)
+
+## 
