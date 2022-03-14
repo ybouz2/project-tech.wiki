@@ -2,6 +2,13 @@
 
 Please see the [README.md](https://github.com/ybouz2/project-tech/blob/main/README.md) for all the sources that I used while developing.
 
+# Concept
+* [Idea's & Concept](https://github.com/ybouz2/project-tech/wiki/Concepts)
+* [Job Story's](https://github.com/ybouz2/project-tech/wiki/Concepts)
+* [Requirements](https://github.com/ybouz2/project-tech/wiki/Concepts)
+* [Interface](https://github.com/ybouz2/project-tech/wiki/Concepts)
+* [Design & Styling](https://github.com/ybouz2/project-tech/wiki/Concepts)
+
 # Project
 * [Concept](https://github.com/ybouz2/project-tech/wiki/Concepts)
 * [Extensions](https://github.com/ybouz2/project-tech/wiki/Extensions)
