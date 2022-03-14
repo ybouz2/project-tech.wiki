@@ -35,9 +35,16 @@ EJS is mostly useful whenever you have to output HTML with a lot of javascript.
 PUG is a Javascript library that was previously known as JADE. It is an easy-to-code template engine used to code HTML in a more readable fashion. One upside to PUG is that it equips developers to code reusable HTML documents by pulling data dynamically from the API.
 
 ### Pro's
-
+* Clean Syntax
+* Allows writing inline JavaScript
+* Reuse code in other languages
+* High performance on the server and client side
 
 ### Con's
+* Bad performance
+* Unforgiving in case of indentation errors
+* Cannot copy/paste examples from the internet
+* Small Community
 
 ## HBS (Handlebars)
 ![HBS](https://miro.medium.com/max/705/1*osz85GCyLMtSzEL7bjAJfw.png)
@@ -46,6 +53,25 @@ Handlebars is a simple templating language.
 It uses a template and an input object to generate HTML or other text formats. Handlebars templates look like regular text with embedded Handlebars expressions.
 
 ### Pro's
-
+* Clear separation of logic and markup
+* Copy/Paste code from the internet
+* Easy to use any template also as partials
+* Good global helpers support
 
 ### Con's
+Handlebars works only with HTML code
+Hard to read documentation
+
+## My choice
+
+My choice ultimately goes to handlebars, the reason for this is that there is a lot to be found about this template engine and there is a large community for it. Another reason to use this is because it's easy to read and my teacher also prefers Handlebars.
+
+________________
+
+sources:
+* [EJS](https://ejs.co/)
+* [EJS Slant Review](https://www.slant.co/options/184/~ejs-review)
+* [PUG (Jade)](https://pugjs.org/api/getting-started.html)
+* [PUG (Jade) Slant Review](https://www.slant.co/options/185/~pug-jade-review)
+* [HBS (Handlebars)](https://handlebarsjs.com/)
+* [HBS (Handlebars) Slant Review](https://www.slant.co/options/181/~handlebars-js-review)
