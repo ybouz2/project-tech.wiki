@@ -11,6 +11,12 @@ To be loaded by the Node.js `require()` function, a module must be one of the fo
 * A folder with a `package.json` file containing a `"main"` field.
 * A JavaScript file.
 
+to install packages most of the time you just have to write in your terminal:
+
+```
+$ npm i <- Name of package ->
+```
+
 # Which packages i've used and what they do
 
 ## Express
