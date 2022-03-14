@@ -40,3 +40,12 @@ PUG is a Javascript library that was previously known as JADE. It is an easy-to-
 ### Con's
 
 ## HBS (Handlebars)
+![HBS](https://miro.medium.com/max/705/1*osz85GCyLMtSzEL7bjAJfw.png)
+
+Handlebars is a simple templating language.
+It uses a template and an input object to generate HTML or other text formats. Handlebars templates look like regular text with embedded Handlebars expressions.
+
+### Pro's
+
+
+### Con's
