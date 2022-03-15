@@ -5,4 +5,6 @@ A database is a digital place where data can be stored in a structured and organ
 
 I use MongoDB, which was recommended by school. In my database I have a collection of 'Accounts' in which I store the Username and password of the users. So that they have an account and can start searching for their babysitter. If the username allready excist in the database new users won't be able to use that same username. 
 
+
+
 ![Databse](https://darvishdarab.github.io/cs421_f20/assets/images/client-server-1-d85a93ea16590c10bed340dd78294d0d.png)
