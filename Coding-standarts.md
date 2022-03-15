@@ -28,8 +28,8 @@ You give each function a name, to keep an overview of which function does what, 
 
 ____
 sources:
-[MMZI](https://www.ommzi.com/coding-standards-why-is-it-important/)
-[BrowserStack](https://www.browserstack.com/guide/coding-standards-best-practices#:~:text=Practices%20To%20Follow-,What%20are%20Coding%20Standards%3F,sophisticated%20and%20highly%20functional%20code.)
+* [MMZI](https://www.ommzi.com/coding-standards-why-is-it-important/)
+* [BrowserStack](https://www.browserstack.com/guide/coding-standards-best-practices#:~:text=Practices%20To%20Follow-,What%20are%20Coding%20Standards%3F,sophisticated%20and%20highly%20functional%20code.)
 
 
 
