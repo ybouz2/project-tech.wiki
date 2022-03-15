@@ -1,6 +1,3 @@
-# Assignment
-Write as many concept ideas you have for the feature you want to create. (Who is the target audience? What will the look and feel be? What are the main user interactions?)
-
 # My ideas
 
 During the lecture i started brainstorming on what kind of ideas i find interesting. First i started to think about some subjects and then i started to thing about who i could match with eachother within the subject. this are the ideas that came out:
