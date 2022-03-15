@@ -29,6 +29,8 @@ These parents don't want to miss anything (they suffer from fomo) and have a lot
 
 NGPs want to get more out of life than just being a father or mother. This group breaks with traditions, behaviors and expectations, which are very similar to millennials (but people over 40 can also be NGPs).
 
+![Frankwatching](https://cdn.frankwatching.com/app/uploads/2019/10/hippe-ouders-op-festival-met-kinderen.jpg)
+
 __________
 source: [Frank Watching](https://www.frankwatching.com/archive/2019/10/16/new-generation-parents-campagnes/)
 
