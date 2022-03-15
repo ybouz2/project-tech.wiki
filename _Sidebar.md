@@ -7,7 +7,7 @@ Please see the [README.md](https://github.com/ybouz2/project-tech/blob/main/READ
 * [Idea's & Concept](https://github.com/ybouz2/project-tech/wiki/Ideas-&-Concepts)
 * [Job Story's & Requirements](https://github.com/ybouz2/project-tech/wiki/Job-Stories-&-Requirements)
 * [Feature & Benchmark](https://github.com/ybouz2/project-tech/wiki/Concepts)
-* [Wireframes](https://github.com/ybouz2/project-tech/wiki/Concepts)
+* [Wireframes](https://github.com/ybouz2/project-tech/wiki/Wireframes)
 
 # Project
 * [Version Control](https://github.com/ybouz2/project-tech/wiki/Version-Control)
