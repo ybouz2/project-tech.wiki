@@ -2,7 +2,7 @@
 
 During the lecture i started brainstorming on what kind of ideas i find interesting. First i started to think about some subjects and then i started to thing about who i could match with eachother within the subject. this are the ideas that came out:
 
-* ***Sport:** Matching sport buddies.
+* **Sport:** Matching sport buddies.
 * **Gaming:** Match game buddies.
 * **Daycare:** Match babysitters to parents.
 * **Music Industry:** Matching producers with artists.
