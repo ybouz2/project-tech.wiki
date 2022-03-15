@@ -1,5 +1,5 @@
-![Inloggen](https://drive.google.com/file/d/1x0TRsf0_qt9rc0f9mGrlNIAiCasKnwkC/view)
+![Inloggen](https://github.com/ybouz2/project-tech/blob/main/server/images/login.png)
 
-![Registreren](https://drive.google.com/file/d/11Ssay5yD4MnA3xZeBG1EdpXcHsAYsji5/view)
+![Registreren](https://github.com/ybouz2/project-tech/blob/main/server/images/register.png)
 
-![Profiel info](https://drive.google.com/file/d/1QmEiLp6cPB-IfqG1jW5ubhJFx2HE1k60/view)
+![Profiel info](https://github.com/ybouz2/project-tech/blob/main/server/images/profileinfo.png)
