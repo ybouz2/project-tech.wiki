@@ -11,7 +11,7 @@ Please see the [README.md](https://github.com/ybouz2/project-tech/blob/main/READ
 
 # Project
 * [Version Control](https://github.com/ybouz2/project-tech/wiki/Version-Control)
-* [README & Licence](https://github.com/ybouz2/project-tech/wiki/Version-Control)
+* [README & Licence](https://github.com/ybouz2/project-tech/wiki/READ-ME-&-Licence)
 * [Extensions](https://github.com/ybouz2/project-tech/wiki/Extensions)
 * [Linters](https://github.com/ybouz2/project-tech/wiki/Linters)
 * [Text editors](https://github.com/ybouz2/project-tech/wiki/Text-Editors)
