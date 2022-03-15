@@ -19,6 +19,7 @@ Here’s how lint tools are typically fit into the development process.
 
 ##  JSLint
 ![JSLint](https://www.rezourze.com/rz-storage/2020/09/JSLint-Developer-Tool-JavaScript-Resources-Code-Playground.jpg)
+
 It is a static code analysis tool used in software development for checking if JavaScript source code complies with coding rules. It is provided primarily as a browser-based web application accessible through their domain, but there are also command-line adaptations.
 
 ### Pro's
