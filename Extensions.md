@@ -2,12 +2,15 @@ I use Visual Studio Code it is small download by design and only includes the mi
 
 The list of extenstions i use:
 
-## .Beautify
-
+## Beautify
 
 ## Code spell checker
 
-## ESLint
+## HTML Preview
+
+## HTML Snippets
+
+## JavaScript (ES6) code snippets
 
 ## Live Server
 
