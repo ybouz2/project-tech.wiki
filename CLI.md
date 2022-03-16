@@ -1,7 +1,7 @@
 ![CLI VS Code](https://i.ytimg.com/vi/DGb3ingQRv4/maxresdefault.jpg)
 
 
-A CLI (Command Line Interface is an interface that consists only of text, you write code in wich contain commands. You do this in a terminal, this can be a separate app, but in the text editor that i use (VS Code) it is allready built-in. You can immediately see what is happening. 
+A CLI (Command Line Interface) is an interface that consists only of text, you write code in wich contain commands. You do this in a terminal, this can be a separate app, but in the text editor that i use (VS Code) it is allready built-in. You can immediately see what is happening. 
 
 The advantage of a CLI is that you can give much more detailed commands. The downside is that the CLI has a much steeper learning curve.
 
