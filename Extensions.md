@@ -2,7 +2,7 @@ I use Visual Studio Code it is small download by design and only includes the mi
 
 The list of extenstions i use:
 
-## Beautify
+# Beautify
 ![beautify](https://cdn.devdojo.com/images/december2021/beautify.png)
 
 Beautify `javascript`, `JSON`, `CSS`, `Sass`, and `HTML` in Visual Studio Code.
@@ -12,19 +12,20 @@ VS Code uses js-beautify internally, but it lacks the ability to modify the styl
 for more information on how you can set up your styling you can visit: [Beautify](https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify)
 
 
-## Code spell checker
+# Code spell checker
 ![Code Spell Checker](https://miro.medium.com/max/1400/1*AC2_DxIj37ZUfSn7sXn3zQ.png)
 
 It is basic spell checker that works well also with camelCase code.
 The goal of this spell checker is to help catch common spelling errors while keeping the number of false positives low.
 
+### Example
 ![Spellcheck Example](https://raw.githubusercontent.com/streetsidesoftware/vscode-spell-checker/main/images/example.gif)
 
 
-## HTML Snippets
+# HTML Snippets
 
-## JavaScript (ES6) code snippets
+# JavaScript (ES6) code snippets
 
-## Live Server
+# Live Server
 
-## Auto rename tag
+# Auto rename tag
