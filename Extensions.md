@@ -23,6 +23,11 @@ The goal of this spell checker is to help catch common spelling errors while kee
 
 
 # HTML Snippets
+![HTML Snippets](https://miro.medium.com/max/1400/0*nM7dFaGUHEKs-hLw.png)
+
+Type part of a snippet, press enter, and the snippet unfolds as you can see bellow.
+
+![Html snippets example](https://i.imgur.com/VOhBvHb.gif)
 
 # JavaScript (ES6) code snippets
 
