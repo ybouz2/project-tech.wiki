@@ -3,10 +3,23 @@ I use Visual Studio Code it is small download by design and only includes the mi
 The list of extenstions i use:
 
 ## Beautify
+![beautify](https://cdn.devdojo.com/images/december2021/beautify.png)
+
+Beautify `javascript`, `JSON`, `CSS`, `Sass`, and `HTML` in Visual Studio Code.
+
+VS Code uses js-beautify internally, but it lacks the ability to modify the style you wish to use. This extension enables running js-beautify in VS Code, AND honouring any `.jsbeautifyrc` file in the open file's path tree to load your code styling. Run with **F1** `Beautify` (to beautify a selection) or **F1** `Beautify` file.
+
+for more information on how you can set up your styling you can visit: [Beautify](https://marketplace.visualstudio.com/items?itemName=HookyQR.beautify)
+
 
 ## Code spell checker
+![Code Spell Checker](https://miro.medium.com/max/1400/1*AC2_DxIj37ZUfSn7sXn3zQ.png)
 
-## HTML Preview
+It is basic spell checker that works well also with camelCase code.
+The goal of this spell checker is to help catch common spelling errors while keeping the number of false positives low.
+
+![Spellcheck Example](https://raw.githubusercontent.com/streetsidesoftware/vscode-spell-checker/main/images/example.gif)
+
 
 ## HTML Snippets
 
