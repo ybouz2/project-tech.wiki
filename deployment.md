@@ -45,7 +45,7 @@ Digital Ocean is a cloud-based service
 * Limited Locations, compared to others
 
 
-#My choice
+# My choice
 I didn't had a lot of time to do a big research on deployment because of the deadlines coming up but because Heroku is free and a lot of students chose for Heroku I also chose Heroku so that when i'm stuck and don't know what to do i can ask questions to the students that allready did deploy their webapp.
 
 
