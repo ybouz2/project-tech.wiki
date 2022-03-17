@@ -19,7 +19,15 @@ It’s good to consider loading initial content from HTML to provide a better us
 When using a feature which is not supported based on different browsers or devices, always check if the feature is available in the browser before using it in your JavaScript.
 
 
+# How did I use it?
+When a user does not check the terms and conditions, but wants to create an account, I want to prevent this until the checkbox is checked.
 
+You can do this with the HTML element required. You put this in the input. When the submit button is clicked whithout checking the checkbox, a message will appear stating that you must first agree to the terms and conditions. HTML is supported by almost everything so any user of the application will be able to use the form and receive corresponding error messages.
+This is what the application looks like without JavaScript: 
+![Progressive enhencement](https://github.com/ybouz2/project-tech/blob/main/images/progressive2.gif)
+
+After that you can overwrite with JavaScript. You do this using .removeAttribute. If you want JavaScript to be supported, you want to improve the user experience with JavaScript. With JavaScript you can check if the checkbox is checked and if that is not the case you can disable the button or simply don't let the user submit the form. I chose to disable the button because this is for a better user experience the user knows right away they can't register because they did'nt accept the terms and conditions instead of submitting de form and then wait for the feedback that they did'nt check the checkbox. When JavaScript is properly supported, the user experience will be progressively improved.
+This is what the application looks like with JavaScript:
 
 
 ![Progressive enhencement](https://github.com/ybouz2/project-tech/blob/main/images/progressive.gif)
