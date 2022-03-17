@@ -8,7 +8,15 @@
 # Requirements
 
 ### Must Haves
+* Log in feature.
+* Register feature
+* Delete Account
+
 
 ### Should Haves
+* Good validation on the forms
+
 
 ### Could Haves
+* Profile managment (Add profile pictures etc.)
+* Password forgotten, make new password.
