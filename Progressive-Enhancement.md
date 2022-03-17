@@ -31,3 +31,8 @@ This is what the application looks like with JavaScript:
 
 
 ![Progressive enhencement](https://github.com/ybouz2/project-tech/blob/main/images/progressive.gif)
+
+___________
+Sources:
+* [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement)
+* [The power of Progressive Enhancement](https://archive.hankchizljaw.com/wrote/the-power-of-progressive-enhancement/)
