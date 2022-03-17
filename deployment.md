@@ -28,7 +28,7 @@ Heroku is a software and hardware tool
 
 
 ## Digital Ocean
-![Digital Ocean](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGaYu5wOOtCthgs8q64gv8qCwQNvRX5-I1a66J-pYe1q8DQYx60_yKe4Nh51oqwmgaIEw&usqp=CAU)
+![Digital Ocean](https://www.vectorlogo.zone/logos/digitalocean/digitalocean-ar21.png)
 
 Digital Ocean is a cloud-based service 
 
