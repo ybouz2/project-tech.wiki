@@ -20,7 +20,7 @@ $ npm i <- Name of package ->
 # Which packages i've used and what they do
 
 ## Express
-![Express](https://expressjs.com/images/express-facebook-share.png)
+
 It is an Fast, unopinionated, minimalist web framework for Node.js
 
 Express is a minimal and flexible Node.js web application framework that provides a robust set of features to develop web and mobile applications. It facilitates the rapid development of Node based Web applications. Following are some of the core features of Express framework:
@@ -36,7 +36,7 @@ $ npm install express
 ```
 
 ## bcryptjs
-![bcrypt](https://miro.medium.com/max/1400/1*Zwxtp_EXbNZa6pSBv_oCxA.png)
+
 
 The bcrypt hashing function allows us to build a password security platform that scales with computation power and always hashes every password with a salt.
 
