@@ -1,6 +1,6 @@
 Think of coding standards as a set of rules, techniques, and best practices to create cleaner, more readable, more efficient code with minimal errors. They offer a uniform format by which software engineers can use to build sophisticated and highly functional code.
 
-# Important stndarts
+# Important standarts
 
 # Choose industry-specific coding standards
 
