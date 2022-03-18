@@ -32,6 +32,13 @@ This is what the application looks like with JavaScript:
 
 ![Progressive enhencement](https://github.com/ybouz2/project-tech/blob/main/images/progressive.gif)
 
+
+# API
+
+I also use an Authentication API when the user is Authenticated when entering the index url he will see the home page but when the user is not authenticated he will be redirected to the /login page.
+
+
+
 ___________
 Sources:
 * [MDN Web Docs](https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement)
