@@ -35,8 +35,30 @@ This is what the application looks like with JavaScript:
 
 # API
 
-I also use an Authentication API when the user is Authenticated when entering the index url he will see the home page but when the user is not authenticated he will be redirected to the /login page.
+I also use an API for random advice, when the user is logged in it shows a random advice when you refresh the page the code for this api is as followed:
 
+```
+const resDiv = document.querySelector('#results');
+
+ 
+window.onload = () => {
+  getAdvice();
+};
+ 
+ 
+ 
+function getAdvice() {
+ 
+  fetch('https://api.adviceslip.com/advice').then(response => {
+    return response.json();
+  }).then(adviceData => {
+    const Adviceobj = adviceData.slip;
+    resDiv.innerHTML = `<p>"${Adviceobj.advice}"</p>`;
+  }).catch(error => {
+    console.log(error);
+  });
+ 
+}
 
 
 ___________
